@@ -1,0 +1,15 @@
+/* クロマツの不動産売却メモ 案A 松葉グリーン */
+:root{--km-main:#1F4D3A;--km-bg:#F7F5EF;--km-accent:#B5652B;--km-text:#222}
+body{background:var(--km-bg);color:var(--km-text)}
+.header-container{background:#fff;border-bottom:3px solid var(--km-main)}
+.navi,.navi-in>.menu-header .sub-menu{background:var(--km-main)}
+.navi-in a{color:#fff}
+.navi-in a:hover{background:rgba(255,255,255,.12)}
+.article h2{background:var(--km-main);color:#fff;border-radius:4px}
+.article h3{border-left:6px solid var(--km-main);border-bottom:1px solid #ddd;padding:.4em .6em}
+.article a{color:var(--km-main)}
+/* 査定などの導線ボタン：ボタンブロックに追加CSSクラス km-cta を付ける */
+.wp-block-button.km-cta .wp-block-button__link{background:var(--km-accent);color:#fff;font-weight:700;border-radius:6px}
+.wp-block-button.km-cta .wp-block-button__link:hover{opacity:.88}
+.footer{background:var(--km-main);color:#fff}
+.footer a{color:#fff}
