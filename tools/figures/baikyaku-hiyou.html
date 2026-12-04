@@ -1,0 +1,60 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700;900&display=block" rel="stylesheet">
+<style>
+:root{--main:#1F4D3A;--bg:#F7F5EF;--accent:#B5652B;--ink:#222;--line:#D9D4C7}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Noto Sans JP",sans-serif;color:var(--ink);background:#fff}
+.fig{width:1200px;background:var(--bg);padding:56px 60px 44px;position:relative}
+.fig h2{font-weight:900;font-size:44px;color:var(--main);line-height:1.35}
+.fig .sub{font-weight:500;font-size:24px;color:#555;margin-top:8px}
+.foot{display:flex;justify-content:space-between;align-items:center;margin-top:34px;font-size:20px;color:#666}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--main);font-size:22px}
+/* fig1 */
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:36px}
+.card{background:#fff;border:3px solid var(--line);border-radius:16px;padding:26px 14px 22px;text-align:center;position:relative}
+.card.big{border-color:var(--accent)}
+.num{width:52px;height:52px;border-radius:50%;background:var(--main);color:#fff;font-weight:900;font-size:28px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+.card.big .num{background:var(--accent)}
+.card b{display:block;font-weight:900;font-size:30px;line-height:1.3;color:var(--main);min-height:80px;display:flex;align-items:center;justify-content:center}
+.card span{display:block;font-size:20px;line-height:1.5;margin-top:10px;color:#444}
+.tag{position:absolute;top:-18px;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;font-weight:700;font-size:18px;padding:4px 14px;border-radius:20px;white-space:nowrap}
+/* fig2 */
+.row{margin-top:40px}
+.row .lbl{font-weight:900;font-size:28px;color:var(--main);margin-bottom:12px}
+.bar{display:flex;height:96px;border-radius:12px;overflow:hidden;font-weight:900;color:#fff}
+.bar div{display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2;white-space:nowrap}
+.bar small{font-size:18px;font-weight:700;opacity:.95}
+.keep{background:var(--main);font-size:34px}
+.cost{background:#8A8574;font-size:16px}
+.tax{background:var(--accent);font-size:30px}
+.note0{margin-top:10px;font-size:22px;color:var(--accent);font-weight:700}
+.total{margin-top:30px;font-size:22px;color:#444;border-top:2px solid var(--line);padding-top:18px;line-height:1.6}
+</style></head><body>
+
+<div class="fig" id="fig1">
+<h2>家を売るときにかかるお金は、大きく5つ</h2>
+<div class="sub">オレンジの2つは金額が大きくなりやすいもの</div>
+<div class="cards">
+ <div class="card big"><div class="tag">金額が大きい</div><div class="num">1</div><b>仲介<br>手数料</b><span>不動産会社の仲介で売るとき</span></div>
+ <div class="card"><div class="num">2</div><b>印紙税</b><span>売買契約書に貼る税金</span></div>
+ <div class="card"><div class="num">3</div><b>登記・<br>書類代</b><span>ローンの抵当権を消すときなど</span></div>
+ <div class="card"><div class="num">4</div><b>測量・解体<br>片付け</b><span>必要なときだけ</span></div>
+ <div class="card big"><div class="tag">金額が大きい</div><div class="num">5</div><b>税金</b><span>売って利益が出たとき</span></div>
+</div>
+<div class="foot"><span>※不動産会社が直接買い取る「買取」では、仲介手数料はかかりません</span><span class="brand">クロマツの不動産売却メモ</span></div>
+</div>
+
+<div class="fig" id="fig2" style="margin-top:40px">
+<h2>2,000万円で売ったら、手元にいくら残る？</h2>
+<div class="sub">相続した実家を売る仮想の例（実在の取引ではありません）</div>
+<div class="row"><div class="lbl">税金の特例が使えない場合</div>
+ <div class="bar"><div class="keep" style="width:77.75%">約1,555万円<small>手元に残る</small></div><div class="cost" style="width:3.7%">費用</div><div class="tax" style="width:18.55%">約371万円<small>税金</small></div></div>
+</div>
+<div class="row"><div class="lbl">相続空き家の3,000万円控除が使える場合</div>
+ <div class="bar"><div class="keep" style="width:96.3%">約1,926万円<small>手元に残る</small></div><div class="cost" style="width:3.7%">費用</div></div>
+ <div class="note0">→ 税金 0円（確定申告は必要）</div>
+</div>
+<div class="total">費用（約74万円）＝ 仲介手数料の上限 約73万円 ＋ 印紙税 1万円 ＋ 書類代 数千円<br><b style="color:var(--accent)">差は約371万円。</b>特例が使えるかどうかが、いちばん大きな分かれ目です。</div>
+<div class="foot"><span>※2026年12月時点の制度による概算</span><span class="brand">クロマツの不動産売却メモ</span></div>
+</div>
+</body></html>
