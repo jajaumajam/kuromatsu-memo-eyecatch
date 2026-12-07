@@ -1,0 +1,15 @@
+:root{--main:#1F4D3A;--bg:#F7F5EF;--accent:#B5652B;--line:#D9D4C7}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Noto Sans JP",sans-serif;color:#222;background:#fff}
+.fig{width:720px;background:var(--bg);padding:40px 36px 30px}
+h2{font-weight:900;font-size:42px;color:var(--main);line-height:1.3}
+.list{margin-top:24px;display:flex;flex-direction:column;gap:14px}
+.it{display:flex;align-items:center;gap:20px;background:#fff;border:3px solid var(--line);border-radius:14px;padding:18px 22px}
+.it.hl{border-color:var(--accent)}
+.n{flex:none;width:56px;height:56px;border-radius:50%;background:var(--main);color:#fff;font-weight:900;font-size:30px;display:flex;align-items:center;justify-content:center}
+.hl .n{background:var(--accent)}
+.it span{display:block;font-size:26px;line-height:1.45;color:#333;font-weight:500}
+.big{font-weight:900;font-size:44px;color:var(--main);line-height:1.2;margin-top:4px}
+.hl .big{color:var(--accent)}
+.foot{margin-top:22px;font-size:20px;color:#666;line-height:1.5}
+.brand{margin-top:6px;text-align:right;font-weight:700;color:var(--main);font-size:20px}
