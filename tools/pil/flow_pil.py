@@ -12,16 +12,17 @@ OKBG = (0xE6, 0xEF, 0xE9); NGBG = (0xF6, 0xEA, 0xDF); TXT = (0x33, 0x33, 0x33)
 S = 2
 
 def wrap(f, t, maxw):
+    import re
     out = []
     for para in t.split('\n'):
         cur = ''
-        for ch in para:
-            if f.getlength(cur + ch) > maxw and cur:
-                if ch in '、。）」』，．・ー':
-                    cur += ch; continue
-                out.append(cur); cur = ch
+        for tok in re.findall(r'[0-9A-Za-z.,%]+|.', para):
+            if f.getlength(cur + tok) > maxw and cur:
+                if tok in '、。）」』，．・ー':
+                    cur += tok; continue
+                out.append(cur); cur = tok
             else:
-                cur += ch
+                cur += tok
         out.append(cur)
     return out
 
